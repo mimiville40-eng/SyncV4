@@ -6376,7 +6376,7 @@ run(function()
         if fury < 1 and math.abs(speed - 0.3) < 0.0001 then
             return 13.5 / 60, true
         end
-        local spacing = SwordTiming.Calculate(speed, 'Dynamic', 49.55, 0, 35)
+        local spacing = SwordTiming.Calculate(speed, 'Dynamic', 50, 0, 35)
         if fury < 1 then
             return math.max(0.2, quantize240(spacing * fury)), true
         end
